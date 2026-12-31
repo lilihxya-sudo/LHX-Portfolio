@@ -2126,21 +2126,21 @@
     "date": "",
     "link": "",
     "order": 100,
-    "cover": "sprayer/studio-hero-v2.png",
-    "coverWidth": 1536,
-    "coverHeight": 1024,
+    "cover": "sprayer/scene-greenhouse-v3.png",
+    "coverWidth": 1672,
+    "coverHeight": 941,
     "media": [
       {
         "type": "image",
-        "path": "sprayer/studio-hero-v2.png",
-        "width": 1536,
-        "height": 1024,
-        "caption": "整机造型",
+        "path": "sprayer/scene-greenhouse-v3.png",
+        "width": 1672,
+        "height": 941,
+        "caption": "温室晨间作业",
         "poster": ""
       },
       {
         "type": "image",
-        "path": "sprayer/studio-assembly-v2.png",
+        "path": "sprayer/assembly-alpha-v3.png",
         "width": 1122,
         "height": 1402,
         "caption": "机身分层",
@@ -2160,6 +2160,30 @@
         "width": 2172,
         "height": 724,
         "caption": "材质细节",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "sprayer/scene-orchard-v3.png",
+        "width": 1536,
+        "height": 1024,
+        "caption": "果园作业",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "sprayer/scene-field-v3.png",
+        "width": 1672,
+        "height": 941,
+        "caption": "梯田作业",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "sprayer/studio-hero-v2.png",
+        "width": 1536,
+        "height": 1024,
+        "caption": "整机造型",
         "poster": ""
       }
     ],
