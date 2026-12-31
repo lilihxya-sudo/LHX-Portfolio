@@ -988,7 +988,7 @@
     "id": "roborock",
     "title": "石头科技 · 智能清洁",
     "category": "commerce",
-    "summary": "把产品外观、清洁场景和功能拆到不同画幅。主图先交代机器与基站的关系，后续页面再展示清洁细节和促销信息。",
+    "summary": "以红白主视觉建立产品识别，延展居家清洁场景、功能细节、详情页与多画幅推广素材。",
     "tags": [
       "智能家电"
     ],
@@ -1023,6 +1023,22 @@
         "height": 2030,
         "caption": "活动主视觉与横幅",
         "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "roborock/lifestyle-v6.png",
+        "width": 1536,
+        "height": 1024,
+        "caption": "居家清洁场景",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "roborock/details-v6.png",
+        "width": 2172,
+        "height": 724,
+        "caption": "感知、贴边与拖布细节",
+        "poster": ""
       }
     ],
     "hasVideo": false
@@ -1031,7 +1047,7 @@
     "id": "olay",
     "title": "OLAY · 水光小白瓶",
     "category": "commerce",
-    "summary": "用柔和的侧光勾出白色瓶身边缘，搭配半透明水面和浅金色反光。沿用这套材质与光线，完成主视觉、详情长图和推广素材。",
+    "summary": "沿用白金色与水光材质，从产品主视觉延展到精华质地、晨间护肤场景、详情页及横竖版推广素材。",
     "tags": [
       "美妆护肤"
     ],
@@ -1065,6 +1081,30 @@
         "width": 3201,
         "height": 2007,
         "caption": "推广素材与系列延展",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "olay/hero-v6.png",
+        "width": 1536,
+        "height": 1024,
+        "caption": "水光产品主视觉",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "olay/details-v6.png",
+        "width": 2172,
+        "height": 724,
+        "caption": "精华质地与瓶身特写",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "olay/ritual-v6.png",
+        "width": 1536,
+        "height": 1024,
+        "caption": "晨间护肤场景",
         "poster": ""
       }
     ],
@@ -2180,7 +2220,7 @@
       },
       {
         "type": "image",
-        "path": "sprayer/scene-orchard-v4.png",
+        "path": "sprayer/scene-orchard-v6.png",
         "width": 1448,
         "height": 1086,
         "caption": "果园山地作业",
