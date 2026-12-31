@@ -1,0 +1,52 @@
+[
+  {
+    "id": "brand",
+    "name": "品牌与视觉",
+    "en": "Brand & Visual",
+    "color": "#EB4D38",
+    "ink": "#171615",
+    "cover": "",
+    "order": 1,
+    "count": 4
+  },
+  {
+    "id": "commerce",
+    "name": "电商设计",
+    "en": "E-commerce",
+    "color": "#F4D7A5",
+    "ink": "#282119",
+    "cover": "",
+    "order": 2,
+    "count": 2
+  },
+  {
+    "id": "motion",
+    "name": "商业项目",
+    "en": "Commercial Projects",
+    "color": "#254DE1",
+    "ink": "#FFFFFF",
+    "cover": "",
+    "order": 3,
+    "count": 5
+  },
+  {
+    "id": "product",
+    "name": "产品与空间",
+    "en": "Product & Space",
+    "color": "#292A2C",
+    "ink": "#FFFFFF",
+    "cover": "",
+    "order": 4,
+    "count": 3
+  },
+  {
+    "id": "art",
+    "name": "文创与艺术",
+    "en": "Culture & Art",
+    "color": "#CCBAF5",
+    "ink": "#231B35",
+    "cover": "",
+    "order": 5,
+    "count": 4
+  }
+]
