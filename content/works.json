@@ -2118,7 +2118,7 @@
     "id": "sprayer",
     "title": "智能农业施药机器人",
     "category": "product",
-    "summary": "田间地面起伏，温室通道狭窄。这台概念机器人将行走底盘和喷洒模块分开设计，便于针对不同作业环境调整上部组件。",
+    "summary": "针对人工施药费力、接触药剂的问题，设计可适应田间与温室作业的施药机器人，减少人工负担与药剂暴露。",
     "tags": [
       "工业设计"
     ],
@@ -2172,7 +2172,7 @@
       },
       {
         "type": "image",
-        "path": "sprayer/scene-greenhouse-v4.png",
+        "path": "sprayer/scene-greenhouse-v5.png",
         "width": 1448,
         "height": 1086,
         "caption": "温室通道作业",
