@@ -2126,16 +2126,16 @@
     "date": "",
     "link": "",
     "order": 100,
-    "cover": "sprayer/scene-greenhouse-v3.png",
+    "cover": "sprayer/scene-hero-v4.png",
     "coverWidth": 1672,
     "coverHeight": 941,
     "media": [
       {
         "type": "image",
-        "path": "sprayer/scene-greenhouse-v3.png",
+        "path": "sprayer/scene-hero-v4.png",
         "width": 1672,
         "height": 941,
-        "caption": "温室晨间作业",
+        "caption": "农田晨间作业",
         "poster": ""
       },
       {
@@ -2164,26 +2164,26 @@
       },
       {
         "type": "image",
-        "path": "sprayer/scene-orchard-v3.png",
-        "width": 1536,
-        "height": 1024,
-        "caption": "果园作业",
-        "poster": ""
-      },
-      {
-        "type": "image",
-        "path": "sprayer/scene-field-v3.png",
-        "width": 1672,
-        "height": 941,
-        "caption": "梯田作业",
-        "poster": ""
-      },
-      {
-        "type": "image",
         "path": "sprayer/studio-hero-v2.png",
         "width": 1536,
         "height": 1024,
         "caption": "整机造型",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "sprayer/scene-greenhouse-v4.png",
+        "width": 1448,
+        "height": 1086,
+        "caption": "温室通道作业",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "sprayer/scene-orchard-v4.png",
+        "width": 1448,
+        "height": 1086,
+        "caption": "果园山地作业",
         "poster": ""
       }
     ],
