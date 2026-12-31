@@ -2126,16 +2126,40 @@
     "date": "",
     "link": "",
     "order": 100,
-    "cover": "sprayer/board-26.webp",
-    "coverWidth": 3201,
-    "coverHeight": 2028,
+    "cover": "sprayer/studio-hero-v2.png",
+    "coverWidth": 1536,
+    "coverHeight": 1024,
     "media": [
       {
         "type": "image",
-        "path": "sprayer/board-26.webp",
-        "width": 3201,
-        "height": 2028,
-        "caption": "模块、结构与使用场景",
+        "path": "sprayer/studio-hero-v2.png",
+        "width": 1536,
+        "height": 1024,
+        "caption": "整机造型",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "sprayer/studio-assembly-v2.png",
+        "width": 1122,
+        "height": 1402,
+        "caption": "机身分层",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "sprayer/studio-views-v2.png",
+        "width": 1536,
+        "height": 1024,
+        "caption": "三视图",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "sprayer/studio-details-v2.png",
+        "width": 2172,
+        "height": 724,
+        "caption": "材质细节",
         "poster": ""
       }
     ],
