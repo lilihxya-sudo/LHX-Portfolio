@@ -2126,26 +2126,10 @@
     "date": "",
     "link": "",
     "order": 100,
-    "cover": "sprayer/hero.webp",
-    "coverWidth": 1491,
-    "coverHeight": 1055,
+    "cover": "sprayer/board-26.webp",
+    "coverWidth": 3201,
+    "coverHeight": 2028,
     "media": [
-      {
-        "type": "image",
-        "path": "sprayer/hero.webp",
-        "width": 1491,
-        "height": 1055,
-        "caption": "整机造型",
-        "poster": ""
-      },
-      {
-        "type": "image",
-        "path": "sprayer/board-25.webp",
-        "width": 3200,
-        "height": 2082,
-        "caption": "AGRO SPRAYER · 概念设计",
-        "poster": ""
-      },
       {
         "type": "image",
         "path": "sprayer/board-26.webp",
