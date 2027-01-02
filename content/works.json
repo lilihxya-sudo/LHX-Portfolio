@@ -2604,5 +2604,721 @@
       }
     ],
     "hasVideo": false
+  },
+  {
+    "id": "banglian-brochure",
+    "title": "邦联国际 · 企业画册",
+    "category": "motion",
+    "summary": "以黑金与米白建立视觉层次，整理公司介绍、业务版图与服务内容，统一长篇企业资料的阅读节奏。",
+    "tags": [
+      "企业画册"
+    ],
+    "featured": false,
+    "date": "",
+    "link": "./media/banglian-brochure/document.pdf",
+    "order": 91,
+    "cover": "banglian-brochure/page-01.webp",
+    "coverWidth": 2560,
+    "coverHeight": 1440,
+    "hasVideo": false,
+    "media": [
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-01.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 01 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-02.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 02 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-03.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 03 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-04.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 04 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-05.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 05 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-06.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 06 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-07.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 07 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-08.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 08 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-09.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 09 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-10.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 10 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-11.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 11 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-12.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 12 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-13.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 13 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-14.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 14 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-15.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 15 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-16.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 16 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-17.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 17 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-18.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 18 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-19.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 19 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-20.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 20 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-21.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 21 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-22.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 22 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-23.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 23 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-24.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 24 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-25.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 25 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-26.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 26 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-27.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 27 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-28.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 28 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-29.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 29 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-30.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 30 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "banglian-brochure/page-31.webp",
+        "width": 2560,
+        "height": 1440,
+        "caption": "第 31 页",
+        "poster": ""
+      }
+    ]
+  },
+  {
+    "id": "keran-brochure",
+    "title": "KERAN · 国际物流企业画册",
+    "category": "motion",
+    "summary": "围绕绿色品牌色，将企业数据、全球网络、服务流程与价值主张整理为统一的商务画册。",
+    "tags": [
+      "企业画册"
+    ],
+    "featured": false,
+    "date": "",
+    "link": "./media/keran-brochure/document.pdf",
+    "order": 92,
+    "cover": "keran-brochure/page-01.webp",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "hasVideo": false,
+    "media": [
+      {
+        "type": "image",
+        "path": "keran-brochure/page-01.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 01 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-02.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 02 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-03.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 03 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-04.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 04 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-05.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 05 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-06.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 06 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-07.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 07 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-08.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 08 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-09.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 09 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-10.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 10 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-11.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 11 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-12.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 12 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-13.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 13 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-14.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 14 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-15.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 15 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-16.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 16 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "keran-brochure/page-17.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "第 17 页",
+        "poster": ""
+      }
+    ]
+  },
+  {
+    "id": "culture-proposal",
+    "title": "文创产业 · 商业提案画册",
+    "category": "motion",
+    "summary": "以绿色与水墨乡土意象贯穿提案，将项目概况、市场分析、运营规划与团队信息分层呈现。",
+    "tags": [
+      "企业画册"
+    ],
+    "featured": false,
+    "date": "",
+    "link": "./media/culture-proposal/document.pdf",
+    "order": 93,
+    "cover": "culture-proposal/page-01.webp",
+    "coverWidth": 1280,
+    "coverHeight": 720,
+    "hasVideo": false,
+    "media": [
+      {
+        "type": "image",
+        "path": "culture-proposal/page-01.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 01 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-02.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 02 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-03.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 03 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-04.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 04 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-05.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 05 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-06.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 06 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-07.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 07 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-08.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 08 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-09.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 09 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-10.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 10 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-11.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 11 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-12.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 12 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-13.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 13 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-14.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 14 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-15.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 15 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-16.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 16 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-17.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 17 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-18.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 18 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-19.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 19 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-20.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 20 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-21.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 21 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "culture-proposal/page-22.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 22 页",
+        "poster": ""
+      }
+    ]
+  },
+  {
+    "id": "automotive-competition",
+    "title": "汽车主题 · 竞赛演示设计",
+    "category": "motion",
+    "summary": "为参赛选手制作的汽车主题演示文稿，以橙白配色组织品牌背景、市场分析、客户调研和推广方案。",
+    "tags": [
+      "竞赛演示"
+    ],
+    "featured": false,
+    "date": "",
+    "link": "./media/automotive-competition/document.pdf",
+    "order": 94,
+    "cover": "automotive-competition/page-01.webp",
+    "coverWidth": 1280,
+    "coverHeight": 720,
+    "hasVideo": false,
+    "media": [
+      {
+        "type": "image",
+        "path": "automotive-competition/page-01.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 01 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "automotive-competition/page-02.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 02 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "automotive-competition/page-03.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 03 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "automotive-competition/page-04.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 04 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "automotive-competition/page-05.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 05 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "automotive-competition/page-06.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 06 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "automotive-competition/page-07.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 07 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "automotive-competition/page-08.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 08 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "automotive-competition/page-09.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 09 页",
+        "poster": ""
+      },
+      {
+        "type": "image",
+        "path": "automotive-competition/page-10.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "第 10 页",
+        "poster": ""
+      }
+    ]
   }
 ]
