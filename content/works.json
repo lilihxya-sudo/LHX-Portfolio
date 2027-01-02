@@ -2346,7 +2346,7 @@
     "id": "yuanmingyuan",
     "title": "圆明园 · 文创冰箱贴",
     "category": "art",
-    "summary": "将圆明园建筑的对称轮廓、卷曲线脚与花竹纹样组合为小型冰箱贴，探索浅金、银白与飞鸟延展方案。原始设计保留完整；新增画面为 AI 辅助渲染，用于展示光影、材质与家居场景，具体结构、字形与工艺以原稿为准。",
+    "summary": "以圆明园建筑的对称轮廓和卷曲线脚为主体，融入竹叶、花卉与飞鸟，探索浅金和银白两种配色，让园林记忆成为日常可见的小物。",
     "tags": [
       "文创设计"
     ],
@@ -2354,10 +2354,19 @@
     "date": "",
     "link": "",
     "order": 135,
-    "cover": "yuanmingyuan/render-studio.webp",
+    "cover": "yuanmingyuan/hero-landscape.webp",
     "coverWidth": 1536,
     "coverHeight": 1024,
     "media": [
+      {
+        "type": "image",
+        "path": "yuanmingyuan/hero-landscape.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "山水意境 · 亮金金属竹花款（AI 辅助渲染）",
+        "poster": "",
+        "album": "渲染图"
+      },
       {
         "type": "image",
         "path": "yuanmingyuan/render-studio.webp",
@@ -2365,7 +2374,7 @@
         "height": 1024,
         "caption": "银白款 · 柔光棚拍（AI 辅助渲染）",
         "poster": "",
-        "album": "高清渲染与场景"
+        "album": "渲染图"
       },
       {
         "type": "image",
@@ -2374,7 +2383,7 @@
         "height": 1024,
         "caption": "浅金款 · 浮雕材质特写（AI 辅助渲染）",
         "poster": "",
-        "album": "高清渲染与场景"
+        "album": "渲染图"
       },
       {
         "type": "image",
@@ -2383,7 +2392,7 @@
         "height": 1024,
         "caption": "浅金款 · 家居冰箱场景（AI 辅助渲染）",
         "poster": "",
-        "album": "高清渲染与场景"
+        "album": "使用场景图"
       },
       {
         "type": "image",
@@ -2392,7 +2401,7 @@
         "height": 1024,
         "caption": "飞鸟款 · 金属冰箱场景（AI 辅助渲染）",
         "poster": "",
-        "album": "高清渲染与场景"
+        "album": "使用场景图"
       },
       {
         "type": "image",
@@ -2401,7 +2410,7 @@
         "height": 663,
         "caption": "原始设计 · 独立造型",
         "poster": "",
-        "album": "原始设计"
+        "album": "渲染图"
       },
       {
         "type": "image",
@@ -2410,7 +2419,7 @@
         "height": 1062,
         "caption": "原始设计 · 山水意境展示",
         "poster": "",
-        "album": "原始设计"
+        "album": "渲染图"
       },
       {
         "type": "image",
@@ -2419,7 +2428,7 @@
         "height": 856,
         "caption": "原始设计 · 银白配色",
         "poster": "",
-        "album": "原始设计"
+        "album": "渲染图"
       },
       {
         "type": "image",
@@ -2428,7 +2437,7 @@
         "height": 776,
         "caption": "原始设计 · 建筑轮廓线稿",
         "poster": "",
-        "album": "原始设计"
+        "album": "产品手绘"
       },
       {
         "type": "image",
@@ -2437,7 +2446,7 @@
         "height": 778,
         "caption": "原始设计 · 飞鸟延展方案",
         "poster": "",
-        "album": "原始设计"
+        "album": "产品手绘"
       },
       {
         "type": "image",
@@ -2446,7 +2455,7 @@
         "height": 621,
         "caption": "原始设计 · 正面效果",
         "poster": "",
-        "album": "原始设计"
+        "album": "渲染图"
       },
       {
         "type": "image",
@@ -2455,7 +2464,7 @@
         "height": 626,
         "caption": "原始设计 · 浅金材质方案",
         "poster": "",
-        "album": "原始设计"
+        "album": "渲染图"
       }
     ],
     "hasVideo": false
