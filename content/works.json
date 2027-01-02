@@ -2346,7 +2346,7 @@
     "id": "yuanmingyuan",
     "title": "圆明园 · 文创冰箱贴",
     "category": "art",
-    "summary": "以圆明园建筑的对称轮廓和卷曲线脚为主体，融入竹叶、花卉与飞鸟，探索浅金和银白两种配色，让园林记忆成为日常可见的小物。",
+    "summary": "从圆明园建筑的对称轮廓和卷曲线脚出发，融入花叶与飞鸟，将园林记忆转化为日常可见的文创冰箱贴。",
     "tags": [
       "文创设计"
     ],
@@ -2354,79 +2354,16 @@
     "date": "",
     "link": "",
     "order": 135,
-    "cover": "yuanmingyuan/hero-landscape-matched.webp",
+    "cover": "yuanmingyuan/hero-cover-v3.webp",
     "coverWidth": 1536,
     "coverHeight": 1024,
     "media": [
       {
         "type": "image",
-        "path": "yuanmingyuan/hero-landscape-matched.webp",
+        "path": "yuanmingyuan/hero-cover-v3.webp",
         "width": 1536,
         "height": 1024,
-        "caption": "山水意境 · 浅金金属竹花款（AI 辅助渲染）",
-        "poster": "",
-        "album": "渲染图"
-      },
-      {
-        "type": "image",
-        "path": "yuanmingyuan/render-studio.webp",
-        "width": 1536,
-        "height": 1024,
-        "caption": "银白款 · 柔光棚拍（AI 辅助渲染）",
-        "poster": "",
-        "album": "渲染图"
-      },
-      {
-        "type": "image",
-        "path": "yuanmingyuan/render-detail.webp",
-        "width": 1536,
-        "height": 1024,
-        "caption": "浅金款 · 浮雕材质特写（AI 辅助渲染）",
-        "poster": "",
-        "album": "渲染图"
-      },
-      {
-        "type": "image",
-        "path": "yuanmingyuan/scene-kitchen.webp",
-        "width": 1536,
-        "height": 1024,
-        "caption": "浅金款 · 家居冰箱场景（AI 辅助渲染）",
-        "poster": "",
-        "album": "使用场景图"
-      },
-      {
-        "type": "image",
-        "path": "yuanmingyuan/scene-bird.webp",
-        "width": 1536,
-        "height": 1024,
-        "caption": "飞鸟款 · 金属冰箱场景（AI 辅助渲染）",
-        "poster": "",
-        "album": "使用场景图"
-      },
-      {
-        "type": "image",
-        "path": "yuanmingyuan/original-01.webp",
-        "width": 1118,
-        "height": 663,
-        "caption": "原始设计 · 独立造型",
-        "poster": "",
-        "album": "渲染图"
-      },
-      {
-        "type": "image",
-        "path": "yuanmingyuan/original-02.webp",
-        "width": 2048,
-        "height": 1062,
-        "caption": "原始设计 · 山水意境展示",
-        "poster": "",
-        "album": "渲染图"
-      },
-      {
-        "type": "image",
-        "path": "yuanmingyuan/original-03.webp",
-        "width": 1423,
-        "height": 856,
-        "caption": "原始设计 · 银白配色",
+        "caption": "圆明园 · 山水意境渲染",
         "poster": "",
         "album": "渲染图"
       },
@@ -2450,21 +2387,57 @@
       },
       {
         "type": "image",
-        "path": "yuanmingyuan/original-06.webp",
-        "width": 939,
-        "height": 621,
-        "caption": "原始设计 · 正面效果",
+        "path": "yuanmingyuan/render-studio.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "白膜图 · 造型研究",
+        "poster": "",
+        "album": "白膜图"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/render-detail-v3.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "浅金材质 · 浮雕细节",
         "poster": "",
         "album": "渲染图"
       },
       {
         "type": "image",
-        "path": "yuanmingyuan/original-07.webp",
-        "width": 945,
-        "height": 626,
-        "caption": "原始设计 · 浅金材质方案",
+        "path": "yuanmingyuan/scene-kitchen-v3.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "浅金款 · 厨房冰箱使用场景",
         "poster": "",
-        "album": "渲染图"
+        "album": "使用场景图"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/scene-bird-v3.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "飞鸟款 · 拉丝冰箱使用场景",
+        "poster": "",
+        "album": "使用场景图"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/scene-modern-white-v3.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "浅金款 · 现代暖白厨房",
+        "poster": "",
+        "album": "使用场景图"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/scene-modern-steel-v3.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "飞鸟款 · 现代拉丝冰箱",
+        "poster": "",
+        "album": "使用场景图"
       }
     ],
     "hasVideo": false
