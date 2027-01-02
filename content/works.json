@@ -2443,9 +2443,9 @@
       },
       {
         "type": "image",
-        "path": "changzhi-liuma/baquan-render.webp",
-        "width": 986,
-        "height": 993,
+        "path": "changzhi-liuma/baquan-soft-v10.webp",
+        "width": 1254,
+        "height": 1254,
         "caption": "八泉峡 · 泛舟流光",
         "poster": "",
         "album": "产品渲染"
@@ -2479,11 +2479,11 @@
       },
       {
         "type": "video",
-        "path": "changzhi-liuma/baquan-flow.mp4",
+        "path": "changzhi-liuma/baquan-snow-v10.mp4",
         "width": 1080,
         "height": 1080,
-        "caption": "八泉峡 · 流麻沉降概念动效",
-        "poster": "changzhi-liuma/baquan-render.webp",
+        "caption": "八泉峡 · 飘雪流麻动效",
+        "poster": "changzhi-liuma/baquan-soft-v10.webp",
         "album": "流麻动效"
       },
       {
@@ -2497,7 +2497,7 @@
       },
       {
         "type": "image",
-        "path": "changzhi-liuma/baquan-scene-v9.webp",
+        "path": "changzhi-liuma/baquan-scene-v10.webp",
         "width": 1086,
         "height": 1448,
         "caption": "桌面磁吸展示",
