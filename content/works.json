@@ -2360,10 +2360,10 @@
     "media": [
       {
         "type": "image",
-        "path": "yuanmingyuan/original-04.webp",
-        "width": 1118,
-        "height": 776,
-        "caption": "原始设计 · 建筑轮廓线稿",
+        "path": "yuanmingyuan/sketch-clear-v6.webp",
+        "width": 1505,
+        "height": 1045,
+        "caption": "建筑轮廓 · 高清线稿",
         "poster": "",
         "album": "产品手绘"
       },
@@ -2414,6 +2414,79 @@
       }
     ],
     "hasVideo": false
+  },
+  {
+    "id": "changzhi-liuma",
+    "title": "峡谷流光 · 长治流麻文创",
+    "category": "art",
+    "summary": "以八泉峡与通天峡为主题，将群山、游船与冰瀑凝练为双款流麻文创。保留原稿的蓝紫配色，让内部细闪缓慢沉降，把一段风景转化为可以反复观看的时间。",
+    "tags": [
+      "文创设计"
+    ],
+    "featured": false,
+    "date": "",
+    "link": "",
+    "order": 137,
+    "cover": "changzhi-liuma/tongtian-render.webp",
+    "coverWidth": 991,
+    "coverHeight": 998,
+    "hasVideo": true,
+    "media": [
+      {
+        "type": "image",
+        "path": "changzhi-liuma/tongtian-render.webp",
+        "width": 991,
+        "height": 998,
+        "caption": "通天峡 · 冰境沉光",
+        "poster": "",
+        "album": "产品渲染"
+      },
+      {
+        "type": "image",
+        "path": "changzhi-liuma/baquan-render.webp",
+        "width": 986,
+        "height": 993,
+        "caption": "八泉峡 · 泛舟流光",
+        "poster": "",
+        "album": "产品渲染"
+      },
+      {
+        "type": "image",
+        "path": "changzhi-liuma/tongtian-design.webp",
+        "width": 1352,
+        "height": 1365,
+        "caption": "通天峡 · 图案与造型稿",
+        "poster": "",
+        "album": "图案设计"
+      },
+      {
+        "type": "image",
+        "path": "changzhi-liuma/baquan-design.webp",
+        "width": 1320,
+        "height": 1372,
+        "caption": "八泉峡 · 图案与造型稿",
+        "poster": "",
+        "album": "图案设计"
+      },
+      {
+        "type": "video",
+        "path": "changzhi-liuma/tongtian-flow.mp4",
+        "width": 1080,
+        "height": 1080,
+        "caption": "通天峡 · 流麻沉降概念动效",
+        "poster": "changzhi-liuma/tongtian-render.webp",
+        "album": "流麻动效"
+      },
+      {
+        "type": "video",
+        "path": "changzhi-liuma/baquan-flow.mp4",
+        "width": 1080,
+        "height": 1080,
+        "caption": "八泉峡 · 流麻沉降概念动效",
+        "poster": "changzhi-liuma/baquan-render.webp",
+        "album": "流麻动效"
+      }
+    ]
   },
   {
     "id": "campus",
