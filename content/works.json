@@ -2354,13 +2354,13 @@
     "date": "",
     "link": "",
     "order": 135,
-    "cover": "yuanmingyuan/hero-landscape-softgold.webp",
+    "cover": "yuanmingyuan/hero-landscape-matched.webp",
     "coverWidth": 1536,
     "coverHeight": 1024,
     "media": [
       {
         "type": "image",
-        "path": "yuanmingyuan/hero-landscape-softgold.webp",
+        "path": "yuanmingyuan/hero-landscape-matched.webp",
         "width": 1536,
         "height": 1024,
         "caption": "山水意境 · 浅金金属竹花款（AI 辅助渲染）",
