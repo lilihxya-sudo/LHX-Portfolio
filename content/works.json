@@ -2360,15 +2360,6 @@
     "media": [
       {
         "type": "image",
-        "path": "yuanmingyuan/hero-cover-v3.webp",
-        "width": 1536,
-        "height": 1024,
-        "caption": "圆明园 · 山水意境渲染",
-        "poster": "",
-        "album": "渲染图"
-      },
-      {
-        "type": "image",
         "path": "yuanmingyuan/original-04.webp",
         "width": 1118,
         "height": 776,
@@ -2402,24 +2393,6 @@
         "caption": "浅金材质 · 浮雕细节",
         "poster": "",
         "album": "渲染图"
-      },
-      {
-        "type": "image",
-        "path": "yuanmingyuan/scene-kitchen-v3.webp",
-        "width": 1536,
-        "height": 1024,
-        "caption": "浅金款 · 厨房冰箱使用场景",
-        "poster": "",
-        "album": "使用场景图"
-      },
-      {
-        "type": "image",
-        "path": "yuanmingyuan/scene-bird-v3.webp",
-        "width": 1536,
-        "height": 1024,
-        "caption": "飞鸟款 · 拉丝冰箱使用场景",
-        "poster": "",
-        "album": "使用场景图"
       },
       {
         "type": "image",
