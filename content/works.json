@@ -2343,6 +2343,124 @@
     "hasVideo": false
   },
   {
+    "id": "yuanmingyuan",
+    "title": "圆明园 · 文创冰箱贴",
+    "category": "art",
+    "summary": "将圆明园建筑的对称轮廓、卷曲线脚与花竹纹样组合为小型冰箱贴，探索浅金、银白与飞鸟延展方案。原始设计保留完整；新增画面为 AI 辅助渲染，用于展示光影、材质与家居场景，具体结构、字形与工艺以原稿为准。",
+    "tags": [
+      "文创设计"
+    ],
+    "featured": false,
+    "date": "",
+    "link": "",
+    "order": 135,
+    "cover": "yuanmingyuan/render-studio.webp",
+    "coverWidth": 1536,
+    "coverHeight": 1024,
+    "media": [
+      {
+        "type": "image",
+        "path": "yuanmingyuan/render-studio.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "银白款 · 柔光棚拍（AI 辅助渲染）",
+        "poster": "",
+        "album": "高清渲染与场景"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/render-detail.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "浅金款 · 浮雕材质特写（AI 辅助渲染）",
+        "poster": "",
+        "album": "高清渲染与场景"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/scene-kitchen.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "浅金款 · 家居冰箱场景（AI 辅助渲染）",
+        "poster": "",
+        "album": "高清渲染与场景"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/scene-bird.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "飞鸟款 · 金属冰箱场景（AI 辅助渲染）",
+        "poster": "",
+        "album": "高清渲染与场景"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/original-01.webp",
+        "width": 1118,
+        "height": 663,
+        "caption": "原始设计 · 独立造型",
+        "poster": "",
+        "album": "原始设计"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/original-02.webp",
+        "width": 2048,
+        "height": 1062,
+        "caption": "原始设计 · 山水意境展示",
+        "poster": "",
+        "album": "原始设计"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/original-03.webp",
+        "width": 1423,
+        "height": 856,
+        "caption": "原始设计 · 银白配色",
+        "poster": "",
+        "album": "原始设计"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/original-04.webp",
+        "width": 1118,
+        "height": 776,
+        "caption": "原始设计 · 建筑轮廓线稿",
+        "poster": "",
+        "album": "原始设计"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/original-05.webp",
+        "width": 1120,
+        "height": 778,
+        "caption": "原始设计 · 飞鸟延展方案",
+        "poster": "",
+        "album": "原始设计"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/original-06.webp",
+        "width": 939,
+        "height": 621,
+        "caption": "原始设计 · 正面效果",
+        "poster": "",
+        "album": "原始设计"
+      },
+      {
+        "type": "image",
+        "path": "yuanmingyuan/original-07.webp",
+        "width": 945,
+        "height": 626,
+        "caption": "原始设计 · 浅金材质方案",
+        "poster": "",
+        "album": "原始设计"
+      }
+    ],
+    "hasVideo": false
+  },
+  {
     "id": "campus",
     "title": "校园文创",
     "category": "art",
