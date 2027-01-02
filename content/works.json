@@ -2417,9 +2417,9 @@
   },
   {
     "id": "changzhi-liuma",
-    "title": "峡谷流光 · 长治流麻文创",
+    "title": "峡谷流麻文创",
     "category": "art",
-    "summary": "以八泉峡与通天峡为主题，将群山、游船与冰瀑凝练为双款流麻文创。保留原稿的蓝紫配色，让内部细闪缓慢沉降，把一段风景转化为可以反复观看的时间。",
+    "summary": "以八泉峡与通天峡为灵感的流麻文创产品。",
     "tags": [
       "文创设计"
     ],
@@ -2485,6 +2485,42 @@
         "caption": "八泉峡 · 流麻沉降概念动效",
         "poster": "changzhi-liuma/baquan-render.webp",
         "album": "流麻动效"
+      },
+      {
+        "type": "image",
+        "path": "changzhi-liuma/tongtian-scene-v9.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "冰箱贴日常陈列",
+        "poster": "",
+        "album": "使用场景"
+      },
+      {
+        "type": "image",
+        "path": "changzhi-liuma/baquan-scene-v9.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "桌面磁吸展示",
+        "poster": "",
+        "album": "使用场景"
+      },
+      {
+        "type": "image",
+        "path": "changzhi-liuma/tongtian-card-v8.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "通天峡 · 挂卡展示",
+        "poster": "",
+        "album": "挂卡展示"
+      },
+      {
+        "type": "image",
+        "path": "changzhi-liuma/baquan-card-v8.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "八泉峡 · 挂卡展示",
+        "poster": "",
+        "album": "挂卡展示"
       }
     ]
   },
